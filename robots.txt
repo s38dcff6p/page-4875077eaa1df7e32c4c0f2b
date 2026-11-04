@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-a694420cd3.tvspxcm.cn/sitemap.xml
